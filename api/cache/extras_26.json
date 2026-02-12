@@ -1,0 +1,20 @@
+{
+    "data": {
+        "id": "1",
+        "property_id": "26",
+        "video_url_1": "uploads/properties/26/video_1_1763732218.mp4",
+        "video_url_2": null,
+        "video_file_name_1": "Naive_Bayes__\u0915\u0947\u0938_\u0938\u0941\u0932\u091d\u093e\u0928\u093e.mp4",
+        "video_file_name_2": null,
+        "seasonal_pricing_spring": "15.00",
+        "seasonal_pricing_summer": null,
+        "seasonal_pricing_fall": null,
+        "seasonal_pricing_winter": "15.00",
+        "near_beach": "1",
+        "near_lake": "1",
+        "near_mountain": "0",
+        "custom_amenities": null
+    },
+    "expires": 1764862160,
+    "cached_at": "2025-12-04 15:29:20"
+}

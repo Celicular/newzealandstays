@@ -1,0 +1,20 @@
+{
+    "data": {
+        "id": "1168",
+        "property_id": "1256",
+        "video_url_1": null,
+        "video_url_2": null,
+        "video_file_name_1": null,
+        "video_file_name_2": null,
+        "seasonal_pricing_spring": null,
+        "seasonal_pricing_summer": null,
+        "seasonal_pricing_fall": null,
+        "seasonal_pricing_winter": "428.00",
+        "near_beach": "0",
+        "near_lake": "0",
+        "near_mountain": "0",
+        "custom_amenities": null
+    },
+    "expires": 1769076947,
+    "cached_at": "2026-01-22 09:15:47"
+}

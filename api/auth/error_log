@@ -1,0 +1,388 @@
+[15-Dec-2025 06:27:32 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/auth/../config.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/auth/check_session.php on line 5
+[15-Dec-2025 06:27:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/auth/../config.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/auth/check_session.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/auth/check_session.php on line 5
+[15-Dec-2025 07:43:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[15-Dec-2025 07:43:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[15-Dec-2025 11:06:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[15-Dec-2025 11:24:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[15-Dec-2025 13:42:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[15-Dec-2025 13:48:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[15-Dec-2025 15:33:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Dec-2025 07:26:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Dec-2025 10:12:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Dec-2025 12:58:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Dec-2025 13:02:15 UTC] Host #75 registered with basic package. Payment: Pending
+[16-Dec-2025 14:53:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 05:52:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 06:58:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 08:44:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 09:44:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 09:47:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 10:37:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 10:55:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 12:04:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 12:48:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 13:21:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Dec-2025 13:23:16 UTC] Host #76 registered with premium package. Payment: Pending
+[17-Dec-2025 13:26:41 UTC] Host #77 registered with premium package. Payment: Pending
+[17-Dec-2025 13:35:48 UTC] Host #78 registered with premium package. Payment: Pending
+[17-Dec-2025 13:36:23 UTC] Host #79 registered with premium package. Payment: Pending
+[17-Dec-2025 13:37:05 UTC] Host #80 registered with premium package. Payment: Pending
+[17-Dec-2025 14:15:14 UTC] Host #81 registered with premium package. Payment: Pending
+[17-Dec-2025 14:15:52 UTC] Host #82 registered with premium package. Payment: Pending
+[17-Dec-2025 14:16:25 UTC] Host #83 registered with premium package. Payment: Pending
+[17-Dec-2025 14:17:14 UTC] Host #84 registered with premium package. Payment: Pending
+[17-Dec-2025 14:18:05 UTC] Host #85 registered with premium package. Payment: Pending
+[17-Dec-2025 15:36:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 05:55:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 06:53:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 07:27:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 07:33:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 07:37:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 09:20:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 09:31:08 UTC] Host #86 registered with premium package. Payment: Pending
+[18-Dec-2025 09:32:28 UTC] Host #87 registered with premium package. Payment: Pending
+[18-Dec-2025 10:40:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 13:21:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Dec-2025 14:26:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Dec-2025 05:52:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Dec-2025 06:56:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Dec-2025 06:56:52 UTC] Host #88 registered with premium package. Payment: Pending
+[19-Dec-2025 06:58:36 UTC] Host #89 registered with premium package. Payment: Pending
+[19-Dec-2025 06:59:40 UTC] Host #90 registered with premium package. Payment: Pending
+[19-Dec-2025 08:32:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Dec-2025 10:07:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Dec-2025 10:09:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 06:25:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 07:50:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 08:23:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 10:59:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 13:23:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 16:02:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 16:17:42 UTC] Host #91 registered with premium package. Payment: Pending
+[20-Dec-2025 16:18:54 UTC] Host #92 registered with premium package. Payment: Pending
+[20-Dec-2025 16:20:02 UTC] Host #93 registered with premium package. Payment: Pending
+[20-Dec-2025 16:21:05 UTC] Host #94 registered with premium package. Payment: Pending
+[20-Dec-2025 16:21:57 UTC] Host #95 registered with premium package. Payment: Pending
+[20-Dec-2025 17:17:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 18:17:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Dec-2025 19:22:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Dec-2025 07:02:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Dec-2025 09:16:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Dec-2025 12:20:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Dec-2025 13:00:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Dec-2025 15:06:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[23-Dec-2025 06:47:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[23-Dec-2025 08:07:37 UTC] Database connection error in getDBConnection(): No such file or directory
+[23-Dec-2025 08:07:37 UTC] Database connection error in getDBConnection(): No such file or directory
+[23-Dec-2025 08:41:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[23-Dec-2025 08:41:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[23-Dec-2025 08:43:04 UTC] Host #96 registered with premium package. Payment: Pending
+[23-Dec-2025 08:44:16 UTC] Host #97 registered with premium package. Payment: Pending
+[23-Dec-2025 08:45:20 UTC] Host #98 registered with premium package. Payment: Pending
+[23-Dec-2025 08:46:09 UTC] Host #99 registered with premium package. Payment: Pending
+[23-Dec-2025 08:47:21 UTC] Host #100 registered with premium package. Payment: Pending
+[23-Dec-2025 10:10:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[23-Dec-2025 10:10:26 UTC] Host #101 registered with premium package. Payment: Pending
+[23-Dec-2025 11:53:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[23-Dec-2025 11:54:02 UTC] Host #102 registered with premium package. Payment: Pending
+[23-Dec-2025 11:54:02 UTC] Host #102 registered with premium package. Payment: Pending
+[23-Dec-2025 13:46:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 07:36:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 08:28:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 08:48:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 08:59:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 09:15:28 UTC] Host #103 registered with premium package. Payment: Pending
+[24-Dec-2025 09:16:16 UTC] Host #104 registered with premium package. Payment: Pending
+[24-Dec-2025 09:17:04 UTC] Host #105 registered with premium package. Payment: Pending
+[24-Dec-2025 09:18:18 UTC] Host #106 registered with premium package. Payment: Pending
+[24-Dec-2025 09:19:08 UTC] Host #107 registered with premium package. Payment: Pending
+[24-Dec-2025 10:15:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 10:15:24 UTC] Host #108 registered with premium package. Payment: Pending
+[24-Dec-2025 10:15:24 UTC] Host #108 registered with premium package. Payment: Pending
+[24-Dec-2025 10:16:16 UTC] Host #109 registered with premium package. Payment: Pending
+[24-Dec-2025 11:29:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 12:04:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[24-Dec-2025 13:28:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 05:54:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 07:49:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 09:19:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 11:06:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 11:09:13 UTC] Host #110 registered with premium package. Payment: Pending
+[26-Dec-2025 11:10:33 UTC] Host #111 registered with premium package. Payment: Pending
+[26-Dec-2025 11:11:24 UTC] Host #112 registered with premium package. Payment: Pending
+[26-Dec-2025 11:12:08 UTC] Host #113 registered with premium package. Payment: Pending
+[26-Dec-2025 11:12:56 UTC] Host #114 registered with premium package. Payment: Pending
+[26-Dec-2025 11:13:28 UTC] Host #115 registered with premium package. Payment: Pending
+[26-Dec-2025 11:14:04 UTC] Host #116 registered with premium package. Payment: Pending
+[26-Dec-2025 11:14:41 UTC] Host #117 registered with premium package. Payment: Pending
+[26-Dec-2025 11:15:24 UTC] Host #118 registered with premium package. Payment: Pending
+[26-Dec-2025 11:16:03 UTC] Host #119 registered with premium package. Payment: Pending
+[26-Dec-2025 11:16:40 UTC] Host #120 registered with premium package. Payment: Pending
+[26-Dec-2025 11:29:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 11:36:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 11:44:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 11:44:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[26-Dec-2025 11:50:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 06:48:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 09:00:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 09:02:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 09:02:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 09:33:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 09:37:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 10:12:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 10:55:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 10:57:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 13:21:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 13:52:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 14:29:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 14:34:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 14:36:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[27-Dec-2025 17:19:00 UTC] PHP Parse error:  syntax error, unexpected token "/" in /home/qpcsnexh/bookholidayrental.com/api/auth/forgot-password.php on line 227
+[27-Dec-2025 17:19:11 UTC] PHP Parse error:  syntax error, unexpected token "/" in /home/qpcsnexh/bookholidayrental.com/api/auth/forgot-password.php on line 227
+[27-Dec-2025 17:20:20 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:20:20 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hsg090907.jsr@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[27-Dec-2025 17:20:34 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:21:37 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:21:37 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hsg090907.jsr@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[27-Dec-2025 17:21:45 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:23:05 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:23:05 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hsg090907.jsr@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[27-Dec-2025 17:23:17 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:23:17 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hsg090907.jsr@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[27-Dec-2025 17:23:20 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:23:33 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 17:23:45 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[29-Dec-2025 09:50:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 10:33:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 11:48:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 12:00:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 12:17:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 12:49:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 12:54:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 12:59:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 13:05:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 14:18:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 15:04:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[29-Dec-2025 17:10:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[30-Dec-2025 06:33:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[30-Dec-2025 08:03:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[30-Dec-2025 08:08:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[30-Dec-2025 10:27:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[30-Dec-2025 14:47:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[30-Dec-2025 15:18:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 08:11:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 08:11:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 16:57:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 18:23:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 20:17:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 20:47:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[31-Dec-2025 20:47:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[01-Jan-2026 06:43:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[01-Jan-2026 06:45:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[01-Jan-2026 11:20:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[02-Jan-2026 08:27:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[02-Jan-2026 11:20:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[02-Jan-2026 11:32:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[02-Jan-2026 12:18:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[03-Jan-2026 04:48:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[03-Jan-2026 06:35:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[03-Jan-2026 07:03:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[03-Jan-2026 07:04:11 UTC] Host #123 registered with premium package. Payment: Pending
+[05-Jan-2026 06:00:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 06:01:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 06:02:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 06:30:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 06:40:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 06:40:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 07:09:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 09:45:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[05-Jan-2026 11:45:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[06-Jan-2026 06:54:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 07:50:27 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 07:57:33 UTC] Host #126 registered with premium package. Payment: Pending
+[07-Jan-2026 09:14:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 17:13:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 17:15:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 17:15:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 17:16:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[07-Jan-2026 17:16:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 07:20:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 09:09:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 10:12:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 10:17:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 10:21:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 10:25:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 10:39:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 11:49:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[08-Jan-2026 11:49:46 UTC] Host #127 registered with premium package. Payment: Pending
+[08-Jan-2026 11:52:25 UTC] Host #128 registered with premium package. Payment: Pending
+[08-Jan-2026 11:53:18 UTC] Host #129 registered with premium package. Payment: Pending
+[08-Jan-2026 13:00:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 06:31:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 06:44:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 07:18:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 07:27:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 07:28:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 07:32:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 08:28:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 13:41:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[09-Jan-2026 14:57:08 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 06:44:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 07:02:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 07:07:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 07:12:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 07:16:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 07:19:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 08:17:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[10-Jan-2026 14:13:28 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 07:48:30 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 10:02:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:11:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:11:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:11:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:11:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:11:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:11:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:12:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:12:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:14:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 13:14:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 15:00:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[11-Jan-2026 15:00:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 06:42:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 08:19:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 10:52:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 12:08:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 13:06:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 16:59:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 17:01:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 18:00:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[12-Jan-2026 18:15:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[13-Jan-2026 06:36:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[13-Jan-2026 09:50:45 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[13-Jan-2026 12:06:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[13-Jan-2026 13:47:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 06:30:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 09:08:19 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 11:12:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 11:17:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 11:49:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 14:36:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 16:58:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[14-Jan-2026 17:09:57 UTC] Host #130 registered with premium package. Payment: Pending
+[14-Jan-2026 18:39:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 06:32:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 07:01:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 07:43:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 08:30:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 12:24:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 12:25:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 14:30:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 16:30:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[16-Jan-2026 16:31:54 UTC] Host #131 registered with premium package. Payment: Pending
+[16-Jan-2026 17:38:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 06:49:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 07:02:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 08:52:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 10:45:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 11:06:02 UTC] Host #132 registered with premium package. Payment: Pending
+[17-Jan-2026 11:06:02 UTC] Host #132 registered with premium package. Payment: Pending
+[17-Jan-2026 12:00:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 12:25:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 12:25:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 12:27:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 12:27:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 12:44:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 13:08:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[17-Jan-2026 14:00:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Jan-2026 07:00:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Jan-2026 08:40:17 UTC] Host #133 registered with premium package. Payment: Pending
+[18-Jan-2026 09:52:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Jan-2026 10:43:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Jan-2026 10:43:57 UTC] Host #134 registered with premium package. Payment: Pending
+[18-Jan-2026 13:35:05 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Jan-2026 13:50:08 UTC] Host #135 registered with premium package. Payment: Pending
+[18-Jan-2026 14:38:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[18-Jan-2026 14:44:01 UTC] Host #136 registered with premium package. Payment: Pending
+[18-Jan-2026 15:22:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'u.show_email' in 'SELECT' in /home/qpcsnexh/bookholidayrental.com/api/auth/get-profile.php:23
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/auth/get-profile.php(23): mysqli->prepare()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/auth/get-profile.php on line 23
+[19-Jan-2026 07:29:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Jan-2026 07:30:05 UTC] Host #137 registered with premium package. Payment: Pending
+[19-Jan-2026 08:25:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Jan-2026 09:19:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Jan-2026 09:19:25 UTC] Host #138 registered with premium package. Payment: Pending
+[19-Jan-2026 09:19:26 UTC] Host #138 registered with premium package. Payment: Pending
+[19-Jan-2026 13:09:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Jan-2026 13:09:52 UTC] Host #139 registered with premium package. Payment: Pending
+[19-Jan-2026 13:30:54 UTC] Host #140 registered with premium package. Payment: Pending
+[19-Jan-2026 13:32:27 UTC] Host #141 registered with premium package. Payment: Pending
+[19-Jan-2026 14:30:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Jan-2026 16:25:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[19-Jan-2026 16:25:28 UTC] Host #142 registered with premium package. Payment: Pending
+[19-Jan-2026 16:27:45 UTC] Host #143 registered with premium package. Payment: Pending
+[19-Jan-2026 17:49:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[20-Jan-2026 08:28:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[21-Jan-2026 07:35:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[21-Jan-2026 07:36:59 UTC] Host #144 registered with premium package. Payment: Pending
+[21-Jan-2026 07:37:35 UTC] Host #145 registered with premium package. Payment: Pending
+[21-Jan-2026 08:56:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[21-Jan-2026 08:56:21 UTC] Host #146 registered with premium package. Payment: Pending
+[21-Jan-2026 08:57:25 UTC] Host #147 registered with premium package. Payment: Pending
+[21-Jan-2026 11:48:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[21-Jan-2026 11:48:19 UTC] Host #148 registered with premium package. Payment: Pending
+[21-Jan-2026 12:39:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[21-Jan-2026 12:39:57 UTC] Host #149 registered with premium package. Payment: Pending
+[21-Jan-2026 15:09:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[21-Jan-2026 15:09:33 UTC] Host #150 registered with premium package. Payment: Pending
+[22-Jan-2026 07:35:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Jan-2026 07:35:43 UTC] Host #151 registered with premium package. Payment: Pending
+[22-Jan-2026 07:37:13 UTC] Host #152 registered with premium package. Payment: Pending
+[22-Jan-2026 07:38:48 UTC] Host #153 registered with premium package. Payment: Pending
+[22-Jan-2026 10:09:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 237
+[22-Jan-2026 10:10:07 UTC] Host #154 registered with premium package. Payment: Pending
+[22-Jan-2026 14:18:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[22-Jan-2026 14:19:02 UTC] Host #155 registered with premium package. Payment: Pending
+[22-Jan-2026 15:06:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[23-Jan-2026 16:40:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[23-Jan-2026 16:41:44 UTC] Host #156 registered with premium package. Payment: Pending
+[23-Jan-2026 16:49:32 UTC] Host #157 registered with premium package. Payment: Pending
+[23-Jan-2026 17:03:27 UTC] Host #158 registered with premium package. Payment: Pending
+[23-Jan-2026 17:04:30 UTC] Host #159 registered with premium package. Payment: Pending
+[23-Jan-2026 17:05:23 UTC] Host #160 registered with premium package. Payment: Pending
+[23-Jan-2026 17:38:38 UTC] Host #161 registered with premium package. Payment: Pending
+[23-Jan-2026 17:38:38 UTC] Host #161 registered with premium package. Payment: Pending
+[23-Jan-2026 19:13:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[24-Jan-2026 08:46:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[24-Jan-2026 15:37:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[24-Jan-2026 15:37:19 UTC] Host #162 registered with premium package. Payment: Pending
+[24-Jan-2026 15:39:30 UTC] Host #163 registered with premium package. Payment: Pending
+[24-Jan-2026 15:40:28 UTC] Host #164 registered with premium package. Payment: Pending
+[24-Jan-2026 15:41:21 UTC] Host #165 registered with premium package. Payment: Pending
+[24-Jan-2026 15:42:05 UTC] Host #166 registered with premium package. Payment: Pending
+[24-Jan-2026 16:42:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[24-Jan-2026 16:42:30 UTC] Host #167 registered with premium package. Payment: Pending
+[24-Jan-2026 16:43:25 UTC] Host #168 registered with premium package. Payment: Pending
+[24-Jan-2026 16:44:38 UTC] Host #169 registered with premium package. Payment: Pending
+[24-Jan-2026 16:45:31 UTC] Host #170 registered with premium package. Payment: Pending
+[24-Jan-2026 16:46:40 UTC] Host #171 registered with premium package. Payment: Pending
+[24-Jan-2026 18:08:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[25-Jan-2026 14:53:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[25-Jan-2026 14:53:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[25-Jan-2026 14:53:59 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[25-Jan-2026 14:54:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 12:47:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 14:46:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 15:30:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 15:30:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 17:52:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 23:41:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 23:41:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 23:41:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 23:48:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 282
+[26-Jan-2026 23:48:57 UTC] Host #172 registered with basic package. Payment: Pending

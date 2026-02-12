@@ -1,0 +1,20 @@
+{
+    "data": {
+        "id": "1393",
+        "property_id": "1499",
+        "video_url_1": null,
+        "video_url_2": null,
+        "video_file_name_1": null,
+        "video_file_name_2": null,
+        "seasonal_pricing_spring": null,
+        "seasonal_pricing_summer": "2460.00",
+        "seasonal_pricing_fall": "3075.00",
+        "seasonal_pricing_winter": "3075.00",
+        "near_beach": "0",
+        "near_lake": "0",
+        "near_mountain": "0",
+        "custom_amenities": null
+    },
+    "expires": 1769783489,
+    "cached_at": "2026-01-30 13:31:29"
+}

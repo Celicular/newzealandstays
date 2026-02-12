@@ -1,0 +1,234 @@
+:root {
+  /* NZ Luxury Color Palette */
+  --deep-forest: #1f2f2b;
+  --alpine-mist: #eef2ef;
+  --soft-stone: #d8dcd6;
+  --warm-sand: #f4efe8;
+  --muted-gold: #bfa76a;
+  --glacier-blue: #8faeb5;
+  --charcoal-moss: #2c2f2b;
+
+  /* Typography */
+  --font-sans:
+    "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --font-size: 16px;
+  --background: var(--alpine-mist);
+  --foreground: var(--deep-forest);
+  --card: var(--warm-sand);
+  --card-foreground: var(--deep-forest);
+  --popover: var(--warm-sand);
+  --popover-foreground: var(--deep-forest);
+  --primary: var(--deep-forest);
+  --primary-foreground: var(--alpine-mist);
+  --secondary: var(--soft-stone);
+  --secondary-foreground: var(--deep-forest);
+  --muted: var(--soft-stone);
+  --muted-foreground: var(--charcoal-moss);
+  --accent: var(--muted-gold);
+  --accent-foreground: var(--deep-forest);
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: var(--soft-stone);
+  --input: transparent;
+  --input-background: var(--warm-sand);
+  --switch-background: var(--soft-stone);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--muted-gold);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 1.75rem;
+  --sidebar: var(--alpine-mist);
+  --sidebar-foreground: var(--deep-forest);
+  --sidebar-primary: var(--deep-forest);
+  --sidebar-primary-foreground: var(--alpine-mist);
+  --sidebar-accent: var(--soft-stone);
+  --sidebar-accent-foreground: var(--deep-forest);
+  --sidebar-border: var(--soft-stone);
+  --sidebar-ring: var(--muted-gold);
+}
+
+.dark {
+  --background: var(--charcoal-moss);
+  --foreground: var(--alpine-mist);
+  --card: var(--deep-forest);
+  --card-foreground: var(--alpine-mist);
+  --popover: var(--deep-forest);
+  --popover-foreground: var(--alpine-mist);
+  --primary: var(--alpine-mist);
+  --primary-foreground: var(--deep-forest);
+  --secondary: #3a3f3b;
+  --secondary-foreground: var(--alpine-mist);
+  --muted: #3a3f3b;
+  --muted-foreground: var(--soft-stone);
+  --accent: var(--muted-gold);
+  --accent-foreground: var(--deep-forest);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: #3a3f3b;
+  --input: #3a3f3b;
+  --ring: var(--muted-gold);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: var(--charcoal-moss);
+  --sidebar-foreground: var(--alpine-mist);
+  --sidebar-primary: var(--muted-gold);
+  --sidebar-primary-foreground: var(--deep-forest);
+  --sidebar-accent: #3a3f3b;
+  --sidebar-accent-foreground: var(--alpine-mist);
+  --sidebar-border: #3a3f3b;
+  --sidebar-ring: var(--muted-gold);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  html::-webkit-scrollbar-track {
+    background: var(--alpine-mist);
+  }
+
+  html::-webkit-scrollbar-thumb {
+    background: var(--muted-gold);
+    border-radius: 5px;
+    border: 2px solid var(--alpine-mist);
+    background-clip: content-box;
+  }
+
+  html::-webkit-scrollbar-thumb:hover {
+    background: var(--glacier-blue);
+    background-clip: content-box;
+  }
+
+  html.dark::-webkit-scrollbar-track {
+    background: var(--charcoal-moss);
+  }
+
+  html.dark::-webkit-scrollbar-thumb {
+    border-color: var(--charcoal-moss);
+  }
+
+  /* Firefox */
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted-gold) var(--alpine-mist);
+  }
+
+  html.dark {
+    scrollbar-color: var(--muted-gold) var(--charcoal-moss);
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    line-height: 1.7;
+  }
+
+  /* Dark mode heading and text colors */
+  .dark h1,
+  .dark h2,
+  .dark h3,
+  .dark h4,
+  .dark h5,
+  .dark h6,
+  .dark p {
+    color: var(--alpine-mist);
+  }
+
+  /* Scrollbar styling */
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: var(--muted-gold);
+    border-radius: 4px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: var(--glacier-blue);
+    background-clip: content-box;
+  }
+
+  /* Dark mode scrollbar track */
+  .dark .scrollbar-thin::-webkit-scrollbar-track {
+    background: var(--charcoal-moss);
+  }
+
+  /* Firefox */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted-gold) transparent;
+  }
+
+  .dark .scrollbar-thin {
+    scrollbar-color: var(--muted-gold) var(--charcoal-moss);
+  }
+}

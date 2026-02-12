@@ -1,0 +1,29 @@
+[15-Dec-2025 12:19:00 UTC] Sync data received: [{"list_name":"My Wishlist","properties":["188","187","189"]}]
+[15-Dec-2025 12:19:00 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 12:19:00 UTC] Processing 3 properties for wishlist: 147
+[15-Dec-2025 12:19:00 UTC] Extracted property_id: 188 from: "188"
+[15-Dec-2025 12:19:00 UTC] Successfully added property 188 to wishlist 147
+[15-Dec-2025 12:19:00 UTC] Extracted property_id: 187 from: "187"
+[15-Dec-2025 12:19:00 UTC] Successfully added property 187 to wishlist 147
+[15-Dec-2025 12:19:00 UTC] Extracted property_id: 189 from: "189"
+[15-Dec-2025 12:19:00 UTC] Successfully added property 189 to wishlist 147
+[15-Dec-2025 12:19:00 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 12:19:13 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 12:20:33 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 12:20:49 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 12:21:00 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 13:50:17 UTC] Sync data received: [{"list_name":"Goa","properties":[]}]
+[15-Dec-2025 13:50:17 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[15-Dec-2025 13:50:17 UTC] Properties array is empty or not an array: []
+[15-Dec-2025 13:50:17 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[16-Dec-2025 15:49:51 UTC] Sync data received: [{"list_name":"Jonathan Beiley","properties":[180,179]}]
+[26-Dec-2025 18:11:03 UTC] Sync data received: [{"list_name":"My Wishlist","properties":[]}]
+[06-Jan-2026 17:11:26 UTC] Sync data received: [{"list_name":"My Wishlist","properties":["617","616"]},{"list_name":"Haa","properties":["618"]}]
+[06-Jan-2026 17:11:26 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[06-Jan-2026 17:11:26 UTC] Processing 1 properties for wishlist: 152
+[06-Jan-2026 17:11:26 UTC] Extracted property_id: 618 from: "618"
+[06-Jan-2026 17:11:26 UTC] Successfully added property 618 to wishlist 152
+[06-Jan-2026 17:11:26 UTC] Error building wishlist data from DB: Table 'qpcsnexh_bhr.wishlist_lists' doesn't exist
+[29-Jan-2026 13:18:52 UTC] Sync data received: [{"list_name":"My Wishlist","properties":[]}]
+[30-Jan-2026 11:30:16 UTC] Sync data received: [{"list_name":"My Wishlist","properties":[]}]
+[30-Jan-2026 12:15:20 UTC] Sync data received: [{"list_name":"My Wishlist","properties":[]}]

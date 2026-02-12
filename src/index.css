@@ -1,0 +1,114 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap");
+
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+  }
+
+  h2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+  }
+
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  h4 {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+a {
+  font-weight: 500;
+  text-decoration: inherit;
+}
+
+/* Override Leaflet z-index for modal map container */
+.leaflet-map-container,
+.leaflet-map-container .leaflet-container {
+  z-index: 10 !important;
+  position: relative !important;
+}
+
+.leaflet-map-container .leaflet-pane,
+.leaflet-map-container .leaflet-pane-overlays,
+.leaflet-map-container .leaflet-top,
+.leaflet-map-container .leaflet-bottom {
+  z-index: 10 !important;
+}
+
+.leaflet-map-container .leaflet-marker-icon,
+.leaflet-map-container .leaflet-marker-shadow {
+  z-index: 11 !important;
+}
+
+/* Leaflet z-index overrides */
+.leaflet-bottom {
+  z-index: 1 !important;
+}
+
+.leaflet-top {
+  z-index: 1 !important;
+}
+
+.leaflet-control {
+  z-index: 1 !important;
+}
+
+.leaflet-container {
+  z-index: 0 !important;
+}
+
+.leaflet-pane {
+  z-index: 1 !important;
+}

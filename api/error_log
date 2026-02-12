@@ -1,0 +1,332 @@
+[15-Dec-2025 06:55:42 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[15-Dec-2025 06:55:42 UTC] Database connection error in getDBConnection(): Access denied for user 'qpcsnexh_bhruser'@'localhost' to database 'qpcsnexh_bhr'
+[15-Dec-2025 07:09:09 UTC] Database connection error in getDBConnection(): Access denied for user 'qpcsnexh_bhruser'@'localhost' to database 'qpcsnexh_bhr'
+[15-Dec-2025 07:10:05 UTC] Database connection error in getDBConnection(): Access denied for user 'qpcsnexh_bhruser'@'localhost' to database 'qpcsnexh_bhr'
+[15-Dec-2025 07:10:06 UTC] Database connection error in getDBConnection(): Access denied for user 'qpcsnexh_bhruser'@'localhost' to database 'qpcsnexh_bhr'
+[15-Dec-2025 07:10:07 UTC] Database connection error in getDBConnection(): Access denied for user 'qpcsnexh_bhruser'@'localhost' to database 'qpcsnexh_bhr'
+[15-Dec-2025 07:10:11 UTC] Database connection error in getDBConnection(): Access denied for user 'qpcsnexh_bhruser'@'localhost' to database 'qpcsnexh_bhr'
+[15-Dec-2025 07:32:48 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[15-Dec-2025 07:32:48 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: gamingmercenaryyt@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[15-Dec-2025 12:59:15 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[15-Dec-2025 13:25:24 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[15-Dec-2025 13:51:00 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[15-Dec-2025 13:53:37 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[16-Dec-2025 13:01:52 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[16-Dec-2025 13:01:52 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud21@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 13:22:12 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 13:22:59 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 13:22:59 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin6@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 13:26:15 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 13:26:16 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin7@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 13:35:31 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 13:35:31 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin8@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 13:36:08 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 13:36:08 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin9@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 13:36:21 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 302
+[17-Dec-2025 13:36:49 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 13:36:49 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin10@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 14:15:01 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 14:15:01 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin11@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 14:15:33 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 14:15:33 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin12@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 14:16:12 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 14:16:12 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin13@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 14:16:52 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 14:16:52 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin14@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Dec-2025 14:17:47 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Dec-2025 14:17:47 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin15@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[18-Dec-2025 09:30:48 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[18-Dec-2025 09:30:48 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud22@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[18-Dec-2025 09:32:09 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[18-Dec-2025 09:32:09 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud23@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Dec-2025 06:56:21 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Dec-2025 06:56:21 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud24@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Dec-2025 06:58:21 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Dec-2025 06:58:21 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud25@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Dec-2025 06:59:13 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Dec-2025 06:59:13 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud26@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[20-Dec-2025 16:17:22 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[20-Dec-2025 16:17:28 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[20-Dec-2025 16:17:28 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin16@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[20-Dec-2025 16:18:33 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[20-Dec-2025 16:18:33 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin17@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[20-Dec-2025 16:19:26 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[20-Dec-2025 16:19:26 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin18@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[20-Dec-2025 16:20:51 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[20-Dec-2025 16:20:51 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin19@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[20-Dec-2025 16:21:43 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[20-Dec-2025 16:21:43 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin20@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 08:42:38 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 08:42:45 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 08:42:45 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin21@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 08:43:45 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 08:43:45 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin22@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 08:44:53 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 08:44:53 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin23@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 08:45:47 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 08:45:47 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin24@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 08:46:53 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 08:46:53 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin25@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 10:10:01 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 10:10:01 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud27@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Dec-2025 11:53:32 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Dec-2025 11:53:33 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud28@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 09:15:09 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 09:15:09 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin26@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 09:15:59 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 09:15:59 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin27@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 09:16:46 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 09:16:47 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin28@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 09:17:46 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 09:17:46 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin29@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 09:18:45 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 09:18:45 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin30@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 10:14:56 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 10:14:56 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud29@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Dec-2025 10:15:52 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Dec-2025 10:15:52 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud30@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 06:24:55 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[26-Dec-2025 11:08:54 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:08:55 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud31@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:10:11 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:10:12 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin31@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:11:05 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:11:05 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin32@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:11:51 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:11:52 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin33@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:12:41 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:12:41 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin34@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:13:12 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:13:12 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin35@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:13:47 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:13:47 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin36@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:14:25 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:14:25 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin37@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:15:03 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:15:04 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin38@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:15:43 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:15:44 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin39@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 11:16:26 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 11:16:26 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: roudadmin40@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 18:14:22 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 18:14:58 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 18:14:58 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: gamingmercenaryyt@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 18:15:20 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 18:15:20 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: gamingmercenaryyt@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 18:15:51 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 18:15:52 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: gamingmercenaryyt@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 18:16:03 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 18:16:03 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: gamingmercenaryyt@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 18:17:24 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Dec-2025 18:17:24 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: gamingmercenaryyt@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Dec-2025 18:19:43 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[26-Dec-2025 19:27:13 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[27-Dec-2025 10:56:43 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[27-Dec-2025 10:56:43 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud51@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[30-Dec-2025 15:28:23 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[30-Dec-2025 18:15:07 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[03-Jan-2026 07:03:15 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[03-Jan-2026 07:03:15 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[03-Jan-2026 07:03:34 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[03-Jan-2026 07:03:45 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[03-Jan-2026 07:03:45 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus1@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[05-Jan-2026 06:00:04 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[05-Jan-2026 06:00:04 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud50@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[05-Jan-2026 06:01:14 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 302
+[05-Jan-2026 06:02:00 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[05-Jan-2026 06:02:16 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[05-Jan-2026 06:02:30 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[05-Jan-2026 06:02:30 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud60@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[05-Jan-2026 06:03:21 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 302
+[05-Jan-2026 06:04:55 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[07-Jan-2026 07:57:17 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[07-Jan-2026 07:57:18 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus2@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[08-Jan-2026 11:49:10 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[08-Jan-2026 11:49:10 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus3@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[08-Jan-2026 11:52:07 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[08-Jan-2026 11:52:07 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus4@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[08-Jan-2026 11:52:56 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[08-Jan-2026 11:52:56 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus5@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[11-Jan-2026 13:10:50 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[12-Jan-2026 08:17:45 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[12-Jan-2026 08:20:06 UTC] PHP Fatal error:  Uncaught ArgumentCountError: setcookie() expects at most 7 arguments, 8 given in /home/qpcsnexh/bookholidayrental.com/api/logout.php:21
+Stack trace:
+#0 /home/qpcsnexh/bookholidayrental.com/api/logout.php(21): setcookie()
+#1 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/logout.php on line 21
+[14-Jan-2026 17:09:32 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[14-Jan-2026 17:09:32 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus6@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[16-Jan-2026 16:31:35 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[16-Jan-2026 16:31:36 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus7@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[17-Jan-2026 11:05:38 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[17-Jan-2026 11:05:38 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud32@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[18-Jan-2026 08:39:42 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[18-Jan-2026 08:39:43 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus8@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[18-Jan-2026 10:43:34 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[18-Jan-2026 10:43:34 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud33@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[18-Jan-2026 13:49:50 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[18-Jan-2026 13:49:50 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus9@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[18-Jan-2026 14:43:43 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[18-Jan-2026 14:43:43 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 07:29:29 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 07:29:42 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 07:29:42 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus10@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 09:18:42 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 09:18:42 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud34@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 13:09:29 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 13:09:29 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud35@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 13:30:37 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 13:30:37 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus11@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 13:32:08 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 13:32:08 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud36@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 16:24:59 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 16:24:59 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus12@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 16:25:26 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 302
+[19-Jan-2026 16:27:26 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[19-Jan-2026 16:27:27 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus13@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[19-Jan-2026 16:27:41 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/qpcsnexh/bookholidayrental.com/api/config.php on line 302
+[21-Jan-2026 07:36:43 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 07:36:43 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud37@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[21-Jan-2026 07:37:23 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 07:37:23 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud38@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[21-Jan-2026 08:55:34 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 08:55:34 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus14@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[21-Jan-2026 08:56:56 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 08:56:57 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus15@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[21-Jan-2026 11:47:39 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 11:47:39 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud39@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[21-Jan-2026 12:39:25 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 12:39:25 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet1@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[21-Jan-2026 15:09:01 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[21-Jan-2026 15:09:01 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud40@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[22-Jan-2026 07:35:10 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[22-Jan-2026 07:35:10 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus16@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[22-Jan-2026 07:36:53 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[22-Jan-2026 07:36:53 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus17@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[22-Jan-2026 07:38:31 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[22-Jan-2026 07:38:32 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet2@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[22-Jan-2026 10:09:38 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[22-Jan-2026 10:09:38 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud41@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[22-Jan-2026 14:18:34 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[22-Jan-2026 14:18:34 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud42@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Jan-2026 16:40:55 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 16:41:02 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 16:41:02 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet3@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Jan-2026 16:49:09 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 16:49:09 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet4@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Jan-2026 17:03:04 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 17:03:05 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus18@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Jan-2026 17:04:06 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 17:04:07 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus19@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Jan-2026 17:05:05 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 17:05:05 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus20@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[23-Jan-2026 17:38:22 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[23-Jan-2026 17:38:22 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud43@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 15:36:44 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 15:36:44 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet5@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 15:39:06 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 15:39:07 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet6@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 15:40:06 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 15:40:06 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet7@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 15:41:03 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 15:41:03 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet8@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 15:41:46 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 15:41:46 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: mayurmeet10@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 16:42:05 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 16:42:05 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus21@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 16:43:01 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 16:43:01 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus22@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 16:43:50 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 16:43:50 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus23@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 16:45:13 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 16:45:14 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus24@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[24-Jan-2026 16:46:00 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[24-Jan-2026 16:46:00 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus25@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[26-Jan-2026 23:47:23 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[26-Jan-2026 23:47:23 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: hostroud44@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
+[29-Jan-2026 16:32:17 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:33 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:41 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:42 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:32:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:13 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/helpers/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/helpers/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:23 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/helper/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/helper/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:42 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/apihelpers/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/apihelpers/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:53 UTC] PHP Warning:  require_once(/home/qpcsnexh/bookholidayrental.com/api/helpers/PropertyEmbeddingManager.php): Failed to open stream: No such file or directory in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[29-Jan-2026 16:33:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/qpcsnexh/bookholidayrental.com/api/helpers/PropertyEmbeddingManager.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/qpcsnexh/bookholidayrental.com/api/checkphp.php on line 3
+[30-Jan-2026 17:18:16 UTC] PHPMailer not installed. Run: composer require phpmailer/phpmailer
+[30-Jan-2026 17:18:16 UTC] ✅ EMAIL (mail()) | From: noreply@bookholidayrental.com | To: relyonus26@gmail.com | Subject: 🔐 Verify Your Email – bookholidayrental.com | Type: otp
